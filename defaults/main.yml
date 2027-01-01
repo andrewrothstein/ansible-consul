@@ -1,2 +1,207 @@
 ---
-consul_ver: 1.22.2
+consul_ver: 2.1.1
+# signed by HashiCorp; printed by dl-checksum.sh in the andrewrothstein.hashi role
+consul_checksums:
+  # https://releases.hashicorp.com/consul/1.22.2/consul_1.22.2_SHA256SUMS
+  '1.22.2':
+    darwin_amd64: sha256:87ad3967d78768516497b78d7297544b8cceca7cb4d1a8d676b9453e6bfcaf46
+    darwin_arm64: sha256:c820f31ae10b6a0dea43806d2e2faa071f9ffe5a8adb6fec7d7fdd16b8b030af
+    linux_amd64: sha256:e9ad339128e396238f053269bf8f76aeba1b5fada6f6cb60ab19fe70e133acde
+    linux_arm64: sha256:d33ae72ac71b8b6a3932d246d617e810bd107306814584f2fb56a70f2aa683e2
+    windows_amd64: sha256:7b8a3bb723017d1be87decf3a7bb12661c36e43eba8283b8c04eca60501493ec
+  # https://releases.hashicorp.com/consul/1.22.2+ent/consul_1.22.2+ent_SHA256SUMS
+  '1.22.2+ent':
+    darwin_amd64: sha256:4f89710bcbfa87583250f49f00921de3198c293a47c2e588daebb5117cf7f62a
+    darwin_arm64: sha256:3509addda6b9bf55999c89571c4d28af5987038cf7c65f99d7c4d02400c22aad
+    linux_amd64: sha256:74306c39823e1be11e5968ce3856c21b9fca748d92f9a55e8db72d2c21cf1991
+    linux_arm64: sha256:04aab6dc4c1dee4d1c75632125eeb973825f4ab3973c066f89e8bcea9054b31e
+    windows_amd64: sha256:9f60ef6df80108b1b2195bb9e4de96bfa5384374799e08acfd32c829c1cbcae3
+  # https://releases.hashicorp.com/consul/1.22.3/consul_1.22.3_SHA256SUMS
+  '1.22.3':
+    darwin_amd64: sha256:e4663e1ac1b6171d7f9439121009c930068c2499cfba12e3fcb2e28fdac07b41
+    darwin_arm64: sha256:b2881e2f9c6704fdac53d54dfb3957bf0d280600541a8e8f61d807e96ea7efa0
+    linux_amd64: sha256:0942ef6ed43522adfb4cddbefea2f0e64306318afb8aeab3727563f0caef04be
+    linux_arm64: sha256:ee6f8bee5290c98ad64be28e5a8865a1a299f62b4edd19e8428e3cde9ad58ffa
+    windows_amd64: sha256:137765ef21b78c830ff32863e8f90343d1dab8866544b60c17412cbaaaac7ab8
+  # https://releases.hashicorp.com/consul/1.22.3+ent/consul_1.22.3+ent_SHA256SUMS
+  '1.22.3+ent':
+    darwin_amd64: sha256:1e87a9f8a0ffcca381c8ee2b3b54089e980dc9f0842af7fada8e064b9057e83d
+    darwin_arm64: sha256:0a939c94dfe3755f60e90868b62c3484164d251e361ca52182a2acdcf105114e
+    linux_amd64: sha256:f71d91dbbcae118fe9e6019399dfa5874ab7b36f8bdeef323fc73e30ec580e0d
+    linux_arm64: sha256:9d6463069324768599fe4e90486632044b762a4b7cbce1a981a57b4c22fdac42
+    windows_amd64: sha256:2c7afad6838bcf29b7689f5e957de3ff0e8d5deefbbb14f2a984f94441a1db1a
+  # https://releases.hashicorp.com/consul/1.22.5/consul_1.22.5_SHA256SUMS
+  '1.22.5':
+    darwin_amd64: sha256:88028cf5c040a24193b2efd195efa6a6ca043c8340c7eb6b00343eecdf88ca40
+    darwin_arm64: sha256:a728b166849ce51d107c22073c89217d27510dd9adad3326454273ac80ac2aef
+    linux_amd64: sha256:58603b87fd085282f882fcd02b5165c93b321692514b2ab822dec8dd4cd028a3
+    linux_arm64: sha256:e13bafeb1f5c11b16ca8087387a5ef5b6f7799018f91d5a0705c64c06c5ad61d
+    windows_amd64: sha256:45486ad0436d8f1dfc2a5b06a2f8d0207ec247ccb95c9f76ad389607ca00911d
+  # https://releases.hashicorp.com/consul/1.22.5+ent/consul_1.22.5+ent_SHA256SUMS
+  '1.22.5+ent':
+    darwin_amd64: sha256:d2b17dae9e81a9bc336af43519249bc4227b34a37b70b37462db401b12091210
+    darwin_arm64: sha256:796b11ab0634ee2bf0b92ddd5c72a930b46751afe223b2f21358cf8f75ec66d4
+    linux_amd64: sha256:f11c0c305d591d8ade9b4535666e67c502e92d1515aad3944e4e6819f769ff2b
+    linux_arm64: sha256:d04f6b203a53a9a02e2243c398b3da5e10990f8bd3e02b70b3b37ecd7c24407d
+    windows_amd64: sha256:0d853b3e76ae983900a08a0564396483d9272c8d73bc97765bb067f2ff339adf
+  # https://releases.hashicorp.com/consul/1.22.6/consul_1.22.6_SHA256SUMS
+  '1.22.6':
+    darwin_amd64: sha256:fc9c25898282f51e8e9b1a50f5f77bfbd0ae8556882fbf4338fa9f5f66b68a3c
+    darwin_arm64: sha256:6a9b1e76ef814ee0abb9a414fcc83f15c3c7d60ac93d1516fe4e0b41a3613ee9
+    linux_amd64: sha256:5c2d67c6a364512b3dd0646eaf8bb58fa2fd6b9c890e2f374475deab2a6ec648
+    linux_arm64: sha256:a760371111ff3e1f0813672b240f833077f73c13ea37e75abc223ede534100b6
+    windows_amd64: sha256:8329271e8d6094d88960816269b983d473923b94f45c2d7186be0b7d84d3a40b
+  # https://releases.hashicorp.com/consul/1.22.6+ent/consul_1.22.6+ent_SHA256SUMS
+  '1.22.6+ent':
+    darwin_amd64: sha256:c4661c855b7aec45b0b06d8f66341246e3af6aee31ed76e257a7d33fcc0cb8a1
+    darwin_arm64: sha256:9a1fb9088e76b552d02f32681fb2bd215c38cca1c288f97738ea6e7e6f6a80b9
+    linux_amd64: sha256:6ce47bb6fdfa60c4473d9a63cccb4bf19ef7db50fb9e4cd1ff37f14edc5124b9
+    linux_arm64: sha256:0e3f011e71f48605d40f40b478ac158cfc54ecae789333549d9c365aef65ee09
+    windows_amd64: sha256:b5a639495f55ab772fd93d1aa8db652d39c7ad5f12924569226da29b140121df
+  # https://releases.hashicorp.com/consul/1.22.7/consul_1.22.7_SHA256SUMS
+  '1.22.7':
+    darwin_amd64: sha256:4c768e809905e4ea1869a956e307d6311ebd592888f1dba2a2fbd72bcfe4f18e
+    darwin_arm64: sha256:6356b66f92f81d20e13129b09cdbacae7179952b7285e22f8ef8f8dffbf49758
+    linux_amd64: sha256:fe25cecd8dd3552a8e5b0941cde1d79bb6004eac384aa45679dd1398f947201d
+    linux_arm64: sha256:db54c5fb7c5ceaef97a38ca45dcc0f649ff592a48c73ab320e2d535c78e136cc
+    windows_amd64: sha256:04b719261fa442a0498f9de7cf434341a531a74f11910db2463c6a0f91e829fc
+  # https://releases.hashicorp.com/consul/1.22.7+ent/consul_1.22.7+ent_SHA256SUMS
+  '1.22.7+ent':
+    darwin_amd64: sha256:29f1078c90d7f468ad4aeb9ac84a4a2c19268408795b10af2e8d6913a140a963
+    darwin_arm64: sha256:7ed4ad06f956738bbe1c87f6011a62c2bd1374bd481790a1c7ecadbc0f6a3ca3
+    linux_amd64: sha256:4ba0e2c86160ed88457abe5fb5cdef786cd460f627979338298778af3db49548
+    linux_arm64: sha256:b471c1fb7bc89cd5fa607de1e767c29bc776c1e498ef4662793d7c19f0cc1056
+    windows_amd64: sha256:f606fe52559c461c871a1713f367b7240c7fa5e787ebf9b66527e5c1505e2143
+  # https://releases.hashicorp.com/consul/1.22.8+ent/consul_1.22.8+ent_SHA256SUMS
+  '1.22.8+ent':
+    darwin_amd64: sha256:48ab1b80f8c05aa20e04e5ba9d8eb0628f09550f04d60dc9c778fab0391c9227
+    darwin_arm64: sha256:96a2e655a38b995c2f0a9762b0a26591a3e9c8c0e37ffc83cbc752bf9a42f7e6
+    linux_amd64: sha256:afc6ba6301f0e60422c93d35258bc2e86197a68702388a5c61592f50d9a9a535
+    linux_arm64: sha256:26031523109dce7f311ebf3e9442d745b4565c7214eaf08021850cee1b87bc06
+    windows_amd64: sha256:b4ffc9875cbe453f1597ba86d4c2ef66d6dcb25ce4d1c601637a5dad87cd56a6
+  # https://releases.hashicorp.com/consul/1.22.9+ent/consul_1.22.9+ent_SHA256SUMS
+  '1.22.9+ent':
+    darwin_amd64: sha256:ff663d0430017b7b3f347a778bbd0809be575b25fa46daaa6c38fd494c80e136
+    darwin_arm64: sha256:b492dfb6d9dfcac2c9cdfbe2756be132bd2e792a8079fe770db9f64182a615f0
+    linux_amd64: sha256:d00bbfebea334279ce24c41f53f307eac1df45436f7e48808a6ed5c4312d3379
+    linux_arm64: sha256:9ee43892446c4f081b0382c0b907bf8d8c525dd06d7f97e72dfd3cac1bb34f79
+    windows_amd64: sha256:da59e2b91864dc6c07dcb3e700bafe513e2be8cdfec989938127f9c8ef442026
+  # https://releases.hashicorp.com/consul/1.22.10+ent/consul_1.22.10+ent_SHA256SUMS
+  '1.22.10+ent':
+    darwin_amd64: sha256:55710fcf3444b737d623b17626f178c84482defcd2143151c69980e911289215
+    darwin_arm64: sha256:381c4f629232692aec2cb04b4e5c1630ce1f392bed2337ccdf2a8bb751a085af
+    linux_amd64: sha256:6652896a5a42269ccdfc2ef8539d03029882e0a9c1b1e93151a9a8870dfade82
+    linux_arm64: sha256:41fa222dd3b4b8545990e01dc1d299adc605eda23cb110b430391dfa1720a948
+    windows_amd64: sha256:eeeb8ec0c3d0d699c8fb50a952604fd3ad72fb657c9c94a1eb286642a96aefb4
+  # https://releases.hashicorp.com/consul/1.22.11+ent/consul_1.22.11+ent_SHA256SUMS
+  '1.22.11+ent':
+    darwin_amd64: sha256:dda968b7453e5b4f49cdb16fa1f81ed1e99a6f2140c816a027c6ca9d3f0115d5
+    darwin_arm64: sha256:24fbd4c447e056d785f69a4a826197a61491885d332a1e6a1cd0d04f0bf49202
+    linux_amd64: sha256:cf36e9a453e64ce621aae455fcff6c5cd09173c46b80eadaddf9db998c2e4cd6
+    linux_arm64: sha256:7727fa5002ddd67f4d66db0f676819833ec5ada5b88f1a66d1f966fbb45f210d
+    windows_amd64: sha256:41b5f43bb9d0887cc88eb2894f52bfe298c277c52e7b89bc6737ce7cc3f35970
+  # https://releases.hashicorp.com/consul/1.22.12+ent/consul_1.22.12+ent_SHA256SUMS
+  '1.22.12+ent':
+    darwin_amd64: sha256:b0cc39e1fd1fe966f9cb093a89b0607fa1fd070cb4b49f935651dcaabbdc816a
+    darwin_arm64: sha256:4be4786a1ccc6666d4febb688f92cc8da89e1aa0dd08c73fe452e9536d20ce8f
+    linux_amd64: sha256:c39348d20e1c22e4635b77f3482a2b441fef9a46014a1e648fe9f95b078f7fd0
+    linux_arm64: sha256:4b49178a763d0733ba6693a2d997ee8b76bb4aa57d7c94bbda8324aabfca646e
+    windows_amd64: sha256:a0acfc9396c1a812b908132c40a753b674a3ffb1addefd42947b3013da0b625a
+  # https://releases.hashicorp.com/consul/2.0.0/consul_2.0.0_SHA256SUMS
+  '2.0.0':
+    darwin_amd64: sha256:d91f0f02e62b2697038ae399a78ba17a14a8657e7d8ac82d11dcf17b40b620ea
+    darwin_arm64: sha256:846f2adcb2a931a5114ef240fb95e35ebdcf907191fa421d01fc47b38f0a40b2
+    linux_amd64: sha256:25fe76d3203529af59834cff4a29a128050b630d62901be7ad850b9991ddf991
+    linux_arm64: sha256:caea9d634b18ef137b0e62adac5dd14407cd942092c2c6281b70edd90b86d5e2
+    windows_amd64: sha256:1d4197dd2ada6173dfa7106924efecfd629102c81dfb9f8a3f3df5d6bf96bffb
+  # https://releases.hashicorp.com/consul/2.0.0+ent/consul_2.0.0+ent_SHA256SUMS
+  '2.0.0+ent':
+    darwin_amd64: sha256:03e02afa2f9bb09bff2584f8e9fca5aa4538e87357b5d010825ef6d8c6e07bee
+    darwin_arm64: sha256:a1d75ec6fe1efb7e55c763afc698cea23f1dfa075b441a5161d63210cdad6ff9
+    linux_amd64: sha256:2b0068a416d8ab3c39d574a218b44d47146ee84081251ea3e3a713921939143d
+    linux_arm64: sha256:9a533f17e28e2ae6564434094c94c46e9b5a6aee8b27e5fa274b7aadba292f82
+    windows_amd64: sha256:9d215039fabc14199ad655945066835dd7eb2bd79db79cbeba72b6ee1d85ba3e
+  # https://releases.hashicorp.com/consul/2.0.1/consul_2.0.1_SHA256SUMS
+  '2.0.1':
+    darwin_amd64: sha256:e5c1cf801dcd2f50cb0fec43feda03e74527fa4e28ee04890bfe3eb2ca0faaa1
+    darwin_arm64: sha256:ab6f2baa756b7ade58b335ec98312ff8235bc3d6d520de9c7ec95bd9c8a13485
+    linux_amd64: sha256:f8189736b05e3fe42d27dd83dfbd3a6d7e44b5669b2e51684362e9c1639babe0
+    linux_arm64: sha256:06a88f29c408f02a4c6388dccf30c059b8d8ce3778576701603fbb4dfc03b365
+    windows_amd64: sha256:699b6afc58083b191b77bc819c81545783c9aeb59b841878efedccd84751326c
+  # https://releases.hashicorp.com/consul/2.0.1+ent/consul_2.0.1+ent_SHA256SUMS
+  '2.0.1+ent':
+    darwin_amd64: sha256:0027494f969b1ae5f6627050b0d4f8be67483914779bb2e15929a1a6d268af7a
+    darwin_arm64: sha256:2d9f5a53865d197b12fc70ded6f6c06680466df484fc33c74c1d83a2a711a9d2
+    linux_amd64: sha256:936a904290c5442241acfbd054d03699ed743029a82f65e528e6c88eda894d8d
+    linux_arm64: sha256:81ca34c975965259b953fc6ff08890118777254871ecffbd6c408e68be4a86c5
+    windows_amd64: sha256:92acc7b008bfb7c4bdf195f3f4c72ae0b114bc8d07103b5375614fd69c745f1a
+  # https://releases.hashicorp.com/consul/2.0.2/consul_2.0.2_SHA256SUMS
+  '2.0.2':
+    darwin_amd64: sha256:4e76391b19d2e2db08cd2a910acadc6e67b9e1e9333a7434a7ea3c6c977a8889
+    darwin_arm64: sha256:5954509aec5ed54dabc88fc8e357756c7b0dc56437bd296c1399e525e3657417
+    linux_amd64: sha256:96e56c9d06b4a15bfa316afa39af926c1b67d189f66388dc1eecbb7c26faeed4
+    linux_arm64: sha256:70c13b33f47da13c7c797b57d6ccc8a738ecf33c8e3aec4c268640dc17ba660c
+    windows_amd64: sha256:a4d614026c67a460602727d75ca531bf410f5d31f44fc2d7db6582b00505da46
+  # https://releases.hashicorp.com/consul/2.0.2+ent/consul_2.0.2+ent_SHA256SUMS
+  '2.0.2+ent':
+    darwin_amd64: sha256:ecb51b07b95f128250d2377fd64ef2d3b91429c7862ff3a5c7c4747ad32d8573
+    darwin_arm64: sha256:7af0dc3b4dc8508f24ed2d34c06e7401a6262d14d7f91dc14af10f10943990d6
+    linux_amd64: sha256:c23d458937c5ddf276ff9185f86a6486ab52a4cb7ed8539a78af1e2517591d3d
+    linux_arm64: sha256:1a483f87bbb62990ada991cf0dafcc49afcb1d81f3918b3fff4ca565b46db324
+    windows_amd64: sha256:3e74f563831f9742c36610eef3afbedf449b77b7e9bde5bde30cc97a3f08aa5c
+  # https://releases.hashicorp.com/consul/2.0.3/consul_2.0.3_SHA256SUMS
+  '2.0.3':
+    darwin_amd64: sha256:9a8ced39610be73c4b6c918e64c1589a3fe9747f3a2188b8da55d0a35ddca4e0
+    darwin_arm64: sha256:fed05e8e2a296989c1a5c86e3b38d5f4dbdc7d83e0c0acf4c5fe7e302e8f4fde
+    linux_amd64: sha256:3020eea3fdfd939eb021ecaca105a1513af52b22e76f2ee97ea85acc6ff2f832
+    linux_arm64: sha256:7551d8f07cbfb633d260fe27a9f7144ce08f1cb964e31e15788309dfb6c2fda5
+    windows_amd64: sha256:b7c642e81fd2724f207e4cf2aec3d145302556be31b0b24bd17d3d5507033bca
+  # https://releases.hashicorp.com/consul/2.0.3+ent/consul_2.0.3+ent_SHA256SUMS
+  '2.0.3+ent':
+    darwin_amd64: sha256:521b9e881a6cd478dab2d8318df287316761bd4f22d7670017a5ad22956fc76c
+    darwin_arm64: sha256:5c4baf96610d3efb318c23da1fb8f54ce1a76d623ff5b94452c342e5db42c102
+    linux_amd64: sha256:7e5f5212ac898215813ad1f437988a2ca8a452032da2158a7ad4265e34d1fe10
+    linux_arm64: sha256:bd23b095dfbbaf294f2e9c4d7d8c4691ad53046a56fad0e9fd0dfc0887a1b2df
+    windows_amd64: sha256:d7412ecdf9df6d781a0a8c2898a8f8097a204d23e9d6b8c1c2d9e85d5de30398
+  # https://releases.hashicorp.com/consul/2.0.4/consul_2.0.4_SHA256SUMS
+  '2.0.4':
+    darwin_amd64: sha256:d8c1456641dd5cb9e453bfb054e44abd8152d4e13113cd6e2093cb99b4804845
+    darwin_arm64: sha256:1f51416d27cf5404106e6b2d24de60d4a3677d1a99045e38986f0cc23cb78303
+    linux_amd64: sha256:7a28033850a24fd411722593931625d8b548a27646c3ab70c1379ea7fd2af423
+    linux_arm64: sha256:8530dd2f92c1f4acddf152a96e2629a89e6f0f19229889d20dbf8092927aa742
+    windows_amd64: sha256:53430f0d0d28207005a40116f8d318aef023d3e44cad03affa29ddc3b6d43172
+  # https://releases.hashicorp.com/consul/2.0.4+ent/consul_2.0.4+ent_SHA256SUMS
+  '2.0.4+ent':
+    darwin_amd64: sha256:8184af77b05c614c10b58935de7b9aa9e4e774e8d2f6a161ef75ed089bf1a14e
+    darwin_arm64: sha256:15791a24b58c167e5c2957cdb019b90e75d2d3c4d0fe70fcebc0e0f7a732a14d
+    linux_amd64: sha256:ed024cafa7f78e88b7c9336ac9ca0a42bd414e310905960d610e6935ad01a0cc
+    linux_arm64: sha256:fd060805ed685f7c6b7ed47bba73e4ed916ea3e2c0a203d63e0e5b5d045bb8a9
+    windows_amd64: sha256:31d3b3d1f2d0806e387294b5f75d8e4ec8ce7dd1050400ed9fe30b72afc9b02f
+  # https://releases.hashicorp.com/consul/2.1.0/consul_2.1.0_SHA256SUMS
+  '2.1.0':
+    darwin_amd64: sha256:40e614b6bf47e85387c7a9f65b97e4f0a6f21057c4e50e1b05cbc4691b338d99
+    darwin_arm64: sha256:236d6a579c5fcfb065f416bd3a296ad199a1116c2667481bffdfdc60a5e61468
+    linux_amd64: sha256:a9c9cdf1ed93bd29a9671b02e5433131f3f777bab16c076fcef712a2820bfe33
+    linux_arm64: sha256:eb34b81592e25eadb3fbc553afb2036004dcd316d99a1a8e40a177fde4e0e537
+    windows_amd64: sha256:10d28650868eff28502e541a1df5dc388e6da79f611bd6b6177871c9d02576db
+  # https://releases.hashicorp.com/consul/2.1.0+ent/consul_2.1.0+ent_SHA256SUMS
+  '2.1.0+ent':
+    darwin_amd64: sha256:131df7a314a6e266d8286d9141d5f7d8717746b2aa24dafa3ac3c7397bcb357a
+    darwin_arm64: sha256:911fed82485cddc2a25c8212988e8469bd746220254285033c2e4fc26f36ee09
+    linux_amd64: sha256:30f484b5e97b042f41196698e460915806e4b2b35ab1c7efb7a6a875479868d4
+    linux_arm64: sha256:96ab1596780fa592c064dc93c4fb3260ba2a717f1b6f3b4660340048dd26b646
+    windows_amd64: sha256:eff1c4e4ee4954687eff0419bbdb66dfc5a8fd4d94f7ddc839059a6c9d831fba
+  # https://releases.hashicorp.com/consul/2.1.1/consul_2.1.1_SHA256SUMS
+  '2.1.1':
+    darwin_amd64: sha256:35cc5605dfa97e796b6195944b0be1f7b39571a9b89f5159b36224a50d33c25e
+    darwin_arm64: sha256:f8ab4b38edbabb4fe789491e007711122d47a4ef3c60f81cf1d82f3ce071bad2
+    linux_amd64: sha256:af7da1643d57c7283c6c87a38de587a29ee81d2e6d96596e5afd3234e5d5be60
+    linux_arm64: sha256:9cd72f44d1bbaad083f84f2cb99fa96d00bc53bfc8a84c45b5b963a776a2ef56
+    windows_amd64: sha256:17d419b78357d34d04e2008bf0e12e490c681d657c546abdaadc12ed89e1dcc4
+  # https://releases.hashicorp.com/consul/2.1.1+ent/consul_2.1.1+ent_SHA256SUMS
+  '2.1.1+ent':
+    darwin_amd64: sha256:30f30bad00d318dea33d0fc350cc055884d2680e5c228d0f4a967c99d4c0ca1c
+    darwin_arm64: sha256:a01d4b0b3fd31d6dd7d400438f0246179877ab7a2f1309ea328d1f53cb285b8e
+    linux_amd64: sha256:de9ae4ce2c87d85b1a856477fd5524c4433c3350450cf27000e4c91f2ef98d35
+    linux_arm64: sha256:d463655fa9202ef4bd3d519ffc3822d23d125260ccdd3a70fca01d83e4477511
+    windows_amd64: sha256:d8de335a0b7a11eb2c5e562cf00dc4b78c13e9f3decba0d6c622660dcf8dfba8
