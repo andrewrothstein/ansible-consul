@@ -1,6 +1,8 @@
 ---
 - name: Testing andrewrothstein.consul
   hosts: all
+  vars:
+    hashi_require_pinned_checksums: true
   tasks:
     - name: Installing andrewrothstein.consul
       ansible.builtin.include_role:
